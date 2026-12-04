@@ -6,7 +6,9 @@
 
 RAWEngine is a game engine for realistic outdoor worlds, built on Direct3D 12. RAWEditor is its editor.
 
-Version 0.6.0. RAWEngine is in development and not available for download yet.
+Version 0.6.0, in development.
+
+**[Download RAWInstaller.exe](https://github.com/hello3928/RAWEngine-public/releases/latest/download/RAWInstaller.exe)** (152 MB, Windows 10 or 11, 64-bit). See [Getting started](docs/getting-started.md) for the install steps.
 
 | | |
 |---|---|
