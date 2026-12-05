@@ -50,7 +50,7 @@ Right-click an item in Assets for more options, such as **Place in front of the 
 
 ## Moving the camera
 
-Hold the right mouse button in the viewport to look around and fly.
+Hold the right mouse button in the viewport to look around and fly. The movement keys only move the camera while you hold it.
 
 | Input | Action |
 |---|---|
@@ -134,11 +134,11 @@ The editor starts in editing mode. Nothing moves until you play.
 | F5 | Play the level from where it is now. While paused, continue. |
 | Ctrl+F5 | Play from here. The player starts below the editor's camera. |
 | Alt+S | Simulate. Physics and systems run with the editor's camera, without game code or a player. |
-| Shift+F5, Esc | Stop |
+| Shift+F5 | Stop |
 | F6 | Pause and continue |
 | F7 | Advance one step while paused |
 | F8 | Eject to the editor's camera while the game runs. Press F8 again to return. |
-| Shift+F1 | Free the mouse. Click the viewport to give the game input again. |
+| Esc, Shift+F1 | Free the mouse while the game keeps running. Click the viewport to give the game input again. |
 
 While you play, a coloured frame surrounds the viewport. Red means the game has the input. Amber means you have ejected or are simulating. Grey means the game is paused or has no input.
 
