@@ -40,19 +40,13 @@ The **First person** template's game is in `Source/example/module.cpp`.
 
 ## Building and hot reload
 
-Build a new project's module once from a command prompt. Open a command prompt in the RAWEngine install folder and run:
-
-```
-sdk\RAWBuildModule.cmd C:\path\to\MyGame\MyGame.rawproject
-```
-
-The module goes to the project's `Saved\Builds\Editor` folder. Open, or reopen, the project in RAWEditor to load it. The **Build** menu shows whether a game module is loaded.
-
-After the first build, build from inside the editor:
+Build from inside the editor:
 
 1. Open **Code > Code editor** and edit your files.
 2. Press Ctrl+B.
 3. The editor saves every edited file, builds the module in the background, and reloads it.
+
+A new project's first build takes a minute or two. When it finishes, RAWEditor opens the project again with the game module loaded. Later builds only compile what changed. The module goes to the project's `Saved\Builds\Editor` folder, and the **Build** menu shows whether one is loaded.
 
 If the build fails, nothing changes in the running level. The **Build errors** window lists each error, and the editor underlines it in the code.
 
